@@ -4,7 +4,7 @@
 
 # Hola, soy Maribel Pereyra 👋
 
-**Desarrolladora Full Stack** · Argentina 🇦🇷
+**Desarrolladora Web** · Argentina 🇦🇷
 
 Construyo aplicaciones web de punta a punta con **TypeScript**: interfaces con **Next.js 16** y **React**, APIs con **NestJS** y **Node.js**, y datos en **PostgreSQL** con **TypeORM**.
 
