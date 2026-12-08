@@ -49,8 +49,6 @@ Sistema para pastelería artesanal, con automatizaciones y pedidos personalizado
 | --- | --- | --- |
 | [**autos-gestion**](https://github.com/pulpinc0de/autos-gestion) · [demo](https://pulpinc0de.github.io/autos-gestion/) | Frontend para la gestión de autos | React, Vite, Vitest |
 | [**api-autos**](https://github.com/pulpinc0de/api-autos) | API REST de autos, categorías y usuarios con autenticación JWT | Node.js, Express, MongoDB |
-| [**aqualerta**](https://github.com/pulpinc0de/aqualerta) | Página web para un hackathon de piscicultura | HTML, CSS |
-| [**IS3TP4ASCI**](https://github.com/pulpinc0de/IS3TP4ASCI) | Trabajo práctico de Ingeniería de Software: gestión de incidencias | Python, Gherkin |
 
 ## 📫 Contacto
 
