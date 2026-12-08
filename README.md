@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=pulpinc0de&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206942273%3Fu%3D07a9abff2867db2b54fe9a3d8aa7baa878d66ee2%26v%3D4" alt="Presentación de pulpinc0de" />
+  <img src="header.svg" width="100%" alt="Maribel Pereyra, desarrolladora full stack" />
 </p>
 
 # Hola, soy Maribel Pereyra 👋
@@ -58,4 +58,4 @@ Sistema para pastelería artesanal, con automatizaciones y pedidos personalizado
   <img src="https://www.gitskins.com/api/section/social?username=pulpinc0de&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206942273%3Fu%3D07a9abff2867db2b54fe9a3d8aa7baa878d66ee2%26v%3D4" alt="Redes de pulpinc0de" />
 </p>
 
-<p align="center"><sub>Imágenes generadas con <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Imagen de redes generada con <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
