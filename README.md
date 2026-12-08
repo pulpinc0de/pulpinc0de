@@ -28,6 +28,8 @@ Construyo aplicaciones web de punta a punta con **TypeScript**: interfaces con *
 **Testing**
 
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 
 **También trabajé con:** HTML · CSS · Express · MongoDB · Python · Java · Gherkin · Git
 
