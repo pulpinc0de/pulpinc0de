@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Maribel Pereyra, desarrolladora full stack" />
+  <img src="header.svg" width="100%" alt="Maribel Pereyra, desarrolladora web" />
 </p>
 
 # Hola, soy Maribel Pereyra 👋
